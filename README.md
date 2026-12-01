@@ -2,7 +2,7 @@
 
 An Excel workbook I built to keep equipment records, preventive maintenance schedules, and work orders in one place. The public version uses fictional data so the workbook can be reviewed without exposing operational information.
 
-![Dashboard preview](images/dashboard-preview.png)
+![Dashboard preview](images/dashboard-preview.svg)
 
 ## What it tracks
 
@@ -58,7 +58,7 @@ This version uses calendar-based intervals. It does not include automated PM his
 ## Files
 
 - [Maintenance_Management_Portfolio_v0.2.xlsx](Maintenance_Management_Portfolio_v0.2.xlsx)
-- [Dashboard preview](images/dashboard-preview.png)
+- [Dashboard preview](images/dashboard-preview.svg)
 - [Data dictionary and calculation logic](docs/data-dictionary.md)
 
 ## Skills demonstrated
