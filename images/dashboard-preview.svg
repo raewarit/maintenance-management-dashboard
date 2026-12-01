@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">Maintenance Management Dashboard Preview</title>
+  <desc id="desc">Dashboard showing asset, preventive maintenance, work order, cost, downtime, and data quality metrics using fictional demo data.</desc>
+  <rect width="1280" height="760" fill="#ffffff"/>
+  <rect x="0" y="0" width="1280" height="64" fill="#163A5F"/>
+  <text x="32" y="41" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">MAINTENANCE CONTROL CENTER</text>
+  <rect x="0" y="64" width="1280" height="58" fill="#F8FAFC"/>
+  <text x="32" y="88" font-family="Arial, sans-serif" font-size="15" fill="#475569">Equipment, preventive maintenance and work order snapshot</text>
+  <text x="32" y="108" font-family="Arial, sans-serif" font-size="12" font-style="italic" fill="#64748B">Fictional demo data • 200 prepared rows per register</text>
+  <text x="975" y="88" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#64748B">Reporting date</text>
+  <text x="1160" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">Dec 1, 2026</text>
+  <text x="975" y="109" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#64748B">Due-soon window</text>
+  <text x="1160" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">14 days</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="32" y="142" width="280" height="100" rx="3" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="172" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">Active assets</text>
+    <text x="172" y="218" text-anchor="middle" font-size="34" font-weight="700" fill="#163A5F">5</text>
+
+    <rect x="344" y="142" width="280" height="100" rx="3" fill="#FEF2F2" stroke="#CBD5E1"/>
+    <text x="484" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">Overdue PM</text>
+    <text x="484" y="218" text-anchor="middle" font-size="34" font-weight="700" fill="#B91C1C">1</text>
+
+    <rect x="656" y="142" width="280" height="100" rx="3" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="796" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">Open work orders</text>
+    <text x="796" y="218" text-anchor="middle" font-size="34" font-weight="700" fill="#1F6F8B">3</text>
+
+    <rect x="968" y="142" width="280" height="100" rx="3" fill="#FEF2F2" stroke="#CBD5E1"/>
+    <text x="1108" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">Overdue work orders</text>
+    <text x="1108" y="218" text-anchor="middle" font-size="34" font-weight="700" fill="#B91C1C">1</text>
+
+    <rect x="32" y="258" width="280" height="100" rx="3" fill="#FFF7ED" stroke="#CBD5E1"/>
+    <text x="172" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">On-time closure rate</text>
+    <text x="172" y="334" text-anchor="middle" font-size="34" font-weight="700" fill="#B45309">50%</text>
+
+    <rect x="344" y="258" width="280" height="100" rx="3" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="484" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">Closed job cost</text>
+    <text x="484" y="334" text-anchor="middle" font-size="34" font-weight="700" fill="#168C8C">$410</text>
+
+    <rect x="656" y="258" width="280" height="100" rx="3" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="796" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">Closed downtime</text>
+    <text x="796" y="334" text-anchor="middle" font-size="34" font-weight="700" fill="#1F6F8B">6 hrs</text>
+
+    <rect x="968" y="258" width="280" height="100" rx="3" fill="#F0FDF4" stroke="#CBD5E1"/>
+    <text x="1108" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#64748B">Data issues</text>
+    <text x="1108" y="334" text-anchor="middle" font-size="34" font-weight="700" fill="#166534">0</text>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="32" y="384" width="386" height="308" fill="#ffffff" stroke="#CBD5E1"/>
+    <text x="225" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">PM status</text>
+    <g font-size="12" fill="#475569">
+      <text x="52" y="454">Overdue</text><rect x="142" y="440" width="90" height="18" fill="#168C8C"/><text x="240" y="454">1</text>
+      <text x="52" y="492">Due today</text><rect x="142" y="478" width="90" height="18" fill="#168C8C"/><text x="240" y="492">1</text>
+      <text x="52" y="530">Due soon</text><rect x="142" y="516" width="90" height="18" fill="#168C8C"/><text x="240" y="530">1</text>
+      <text x="52" y="568">Scheduled</text><rect x="142" y="554" width="180" height="18" fill="#168C8C"/><text x="330" y="568">2</text>
+      <text x="52" y="606">Inactive</text><rect x="142" y="592" width="90" height="18" fill="#168C8C"/><text x="240" y="606">1</text>
+      <text x="52" y="644">Check data</text><rect x="142" y="630" width="2" height="18" fill="#168C8C"/><text x="152" y="644">0</text>
+    </g>
+
+    <rect x="447" y="384" width="386" height="308" fill="#ffffff" stroke="#CBD5E1"/>
+    <text x="640" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Work order status</text>
+    <g font-size="12" fill="#475569">
+      <text x="467" y="467">Overdue</text><rect x="566" y="453" width="90" height="18" fill="#1F6F8B"/><text x="664" y="467">1</text>
+      <text x="467" y="515">Open</text><rect x="566" y="501" width="180" height="18" fill="#1F6F8B"/><text x="754" y="515">2</text>
+      <text x="467" y="563">Closed</text><rect x="566" y="549" width="180" height="18" fill="#1F6F8B"/><text x="754" y="563">2</text>
+      <text x="467" y="611">Check data</text><rect x="566" y="597" width="2" height="18" fill="#1F6F8B"/><text x="576" y="611">0</text>
+      <text x="467" y="659">Future</text><rect x="566" y="645" width="2" height="18" fill="#1F6F8B"/><text x="576" y="659">0</text>
+    </g>
+
+    <rect x="862" y="384" width="386" height="308" fill="#ffffff" stroke="#CBD5E1"/>
+    <text x="1055" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Work orders by priority</text>
+    <g font-size="12" fill="#475569">
+      <text x="882" y="486">High</text><rect x="954" y="472" width="180" height="18" fill="#163A5F"/><text x="1142" y="486">2</text>
+      <text x="882" y="551">Medium</text><rect x="954" y="537" width="180" height="18" fill="#163A5F"/><text x="1142" y="551">2</text>
+      <text x="882" y="616">Low</text><rect x="954" y="602" width="90" height="18" fill="#163A5F"/><text x="1052" y="616">1</text>
+    </g>
+  </g>
+
+  <rect x="32" y="710" width="1216" height="30" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="46" y="730" font-family="Arial, sans-serif" font-size="11" fill="#64748B">Static preview of the formula-driven Excel dashboard. All figures shown are fictional demonstration data.</text>
+</svg>
