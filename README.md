@@ -60,6 +60,7 @@ This version uses calendar-based intervals. It does not include automated PM his
 - [Maintenance_Management_Portfolio_v0.2.xlsx](Maintenance_Management_Portfolio_v0.2.xlsx)
 - [Dashboard preview](images/dashboard-preview.svg)
 - [Data dictionary and calculation logic](docs/data-dictionary.md)
+- [KPI decision guide](docs/kpi-decision-guide.md)
 
 ## Skills demonstrated
 
