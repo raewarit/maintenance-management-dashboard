@@ -35,6 +35,21 @@ Assume the dashboard shows 18 open work orders, including 6 overdue, while 4 wor
 
 If 4 of the 6 overdue jobs are waiting for the same part, the decision is not simply to ask technicians to work faster. The useful action is to resolve the shared supply constraint, confirm revised completion dates, and determine whether stocking or sourcing rules should change.
 
+## Reproduce the backlog example
+
+Run [the example](../examples/weekly_review.py) from the repository root using Python 3.10 or later:
+
+```text
+python3 examples/weekly_review.py
+Backlog: 16 opening + 6 new - 4 closed = 18 ending
+Overdue at close of week: 6
+  Inspection access: 1
+  Shared replacement part: 4
+  Unrecorded: 1
+```
+
+The opening count is the backlog just before the first day. New work and closures include both dates in the review window. A job open at the end of the last day counts as overdue if its target date is earlier than that day. The example assumes one row per work order, a known end-of-week blocker where recorded, and no reopens or cancellations. It runs independently of the Excel workbook.
+
 ## Guardrails
 
 - These metrics are management signals, not universal performance standards.
